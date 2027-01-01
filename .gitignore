@@ -1,0 +1,6 @@
+/target
+/dist
+*.log
+*.pdb
+/.claude-flow
+/.claude
